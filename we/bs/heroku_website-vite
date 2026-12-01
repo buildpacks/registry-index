@@ -10,3 +10,4 @@
 {"ns":"heroku","name":"website-vite","version":"3.4.0","yanked":false,"addr":"docker.io/heroku/buildpack-website-vite@sha256:80b79ce39c71375ba8fa59ba169ca171336641eb67dcda62dc902161729fef5a"}
 {"ns":"heroku","name":"website-vite","version":"3.5.0","yanked":false,"addr":"docker.io/heroku/buildpack-website-vite@sha256:237ce5656be266b510611a33f3d416a9ca046a3b0b9f36730ab5a5d4cf7ac9e8"}
 {"ns":"heroku","name":"website-vite","version":"3.5.1","yanked":false,"addr":"docker.io/heroku/buildpack-website-vite@sha256:43add60930ad99361e651e2f07123b42653b63e8f1f29bb37f86190bff3a9f7c"}
+{"ns":"heroku","name":"website-vite","version":"3.5.2","yanked":false,"addr":"docker.io/heroku/buildpack-website-vite@sha256:f8b9533c99bb46ffc89d47e721d295985623926429681d9806d7beaa3afca4e7"}
