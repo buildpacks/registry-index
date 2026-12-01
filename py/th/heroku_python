@@ -102,3 +102,4 @@
 {"ns":"heroku","name":"python","version":"6.10.1","yanked":false,"addr":"docker.io/heroku/buildpack-python@sha256:f29a50a5001e5fce869603e124c2661ce66e40de00d0eacfb317123d76b2d15c"}
 {"ns":"heroku","name":"python","version":"7.0.0","yanked":false,"addr":"docker.io/heroku/buildpack-python@sha256:c82e64f92da503ca0d482466d8588ed9cdb164a3f568da8d62e4a4888d13d442"}
 {"ns":"heroku","name":"python","version":"7.1.0","yanked":false,"addr":"docker.io/heroku/buildpack-python@sha256:62d415f7773dea984cd411e02563b9eba151d4e992b5cd71ea2544590095b813"}
+{"ns":"heroku","name":"python","version":"7.1.1","yanked":false,"addr":"docker.io/heroku/buildpack-python@sha256:2e4d738c474351132229ae90b85cc97f57da7855624e4aa16bd29abcbb0d0508"}
