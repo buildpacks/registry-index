@@ -193,3 +193,4 @@
 {"ns":"heroku","name":"nodejs","version":"5.9.0","yanked":false,"addr":"docker.io/heroku/buildpack-nodejs@sha256:d94b349d78f4bb0b4c1eefaca38c3277a50e91a234f5bc0c879c4331e0b878a9"}
 {"ns":"heroku","name":"nodejs","version":"5.9.1","yanked":false,"addr":"docker.io/heroku/buildpack-nodejs@sha256:b7e2a169e8140983e3108b83c1a47d4c7b31fe09bcad1ca1a31b84d9c9f1e943"}
 {"ns":"heroku","name":"nodejs","version":"5.9.2","yanked":false,"addr":"docker.io/heroku/buildpack-nodejs@sha256:c40ae5e5c80b356a056e4bda050b42a57ddaf8d1fb19eb9a5bac76626c3ee7f9"}
+{"ns":"heroku","name":"nodejs","version":"5.9.3","yanked":false,"addr":"docker.io/heroku/buildpack-nodejs@sha256:21515c2ce38d22fba417af6e37d201898ee701dc20e9a79a284e957e19df27fc"}
