@@ -23,3 +23,4 @@
 {"ns":"heroku","name":"procfile","version":"4.2.2","yanked":false,"addr":"docker.io/heroku/buildpack-procfile@sha256:df5cf3fe9e25ac7956d3d4b77844e4d23fc182ef0de49599c2ec4e3b17316448"}
 {"ns":"heroku","name":"procfile","version":"4.2.3","yanked":false,"addr":"docker.io/heroku/buildpack-procfile@sha256:f67a6be0cea63747736584b79209c59f9ec1170e15c67e0b4c192e500e2ecf48"}
 {"ns":"heroku","name":"procfile","version":"4.2.4","yanked":false,"addr":"docker.io/heroku/buildpack-procfile@sha256:fcb491d38480d54c1788630f04192462a90729e4182bb4c327d2664148bc99b0"}
+{"ns":"heroku","name":"procfile","version":"4.2.5","yanked":false,"addr":"docker.io/heroku/buildpack-procfile@sha256:0bfc3e772870a3c07a49083e6420e0acf9d81ec5af19e50ff87bcc04a433793f"}
