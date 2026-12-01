@@ -8,3 +8,4 @@
 {"ns":"heroku","name":"website-cra","version":"3.4.0","yanked":false,"addr":"docker.io/heroku/buildpack-website-cra@sha256:fcb901bb8ec84e8a316f0c134fa5dbd530c16347a8d8d95e4c7ff4114b3f17dd"}
 {"ns":"heroku","name":"website-cra","version":"3.5.0","yanked":false,"addr":"docker.io/heroku/buildpack-website-cra@sha256:c55e4a0c20ad74a2b51f7d4ee1f68b1c5b3d28c2ee354f938fece56545569d42"}
 {"ns":"heroku","name":"website-cra","version":"3.5.1","yanked":false,"addr":"docker.io/heroku/buildpack-website-cra@sha256:fe5f6ec54796c467554261fd910d7b5425d724b128b2f9ab8faa32e82fe21c7b"}
+{"ns":"heroku","name":"website-cra","version":"3.5.2","yanked":false,"addr":"docker.io/heroku/buildpack-website-cra@sha256:017ebb55c61cd70a034c2d98eddcc00b2e8fdee80e0a0a37e6d6590c16a1d985"}
