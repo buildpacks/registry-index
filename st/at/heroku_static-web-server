@@ -17,3 +17,4 @@
 {"ns":"heroku","name":"static-web-server","version":"3.4.0","yanked":false,"addr":"docker.io/heroku/buildpack-static-web-server@sha256:b590a04c0e92bf191411584183d56bf3aa65c1397deca5984cc1c946b921f5d8"}
 {"ns":"heroku","name":"static-web-server","version":"3.5.0","yanked":false,"addr":"docker.io/heroku/buildpack-static-web-server@sha256:ce6e139ad251da2ab430f0aff405e3d27a3ec052f417827306bfbd5685976dee"}
 {"ns":"heroku","name":"static-web-server","version":"3.5.1","yanked":false,"addr":"docker.io/heroku/buildpack-static-web-server@sha256:6beaa372dc7fb29a911964a24934ead3f093d1894835684ab28cd6dc568c3096"}
+{"ns":"heroku","name":"static-web-server","version":"3.5.2","yanked":false,"addr":"docker.io/heroku/buildpack-static-web-server@sha256:2a983b8ff353e1f22cbe541549ff329f8d03f6178dcc44f4a7218249c52e2735"}
