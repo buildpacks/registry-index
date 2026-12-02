@@ -71,3 +71,4 @@
 {"ns":"paketo-buildpacks","name":"apache-tomee","version":"1.21.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/apache-tomee@sha256:563a53ab5e67c3db830ffac06eb21fc992fab7d2c7e89598b540f2d16265617f"}
 {"ns":"paketo-buildpacks","name":"apache-tomee","version":"1.22.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/apache-tomee@sha256:2c712fbdb303c2e725b87ec1b91915f0a90fa9bca6d93928382cd2911e425f4e"}
 {"ns":"paketo-buildpacks","name":"apache-tomee","version":"1.22.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/apache-tomee@sha256:9f049cc1208873147c8a14ad7d3d5b21f417d1c5122e31bf655b2a4e2580b837"}
+{"ns":"paketo-buildpacks","name":"apache-tomee","version":"1.22.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/apache-tomee@sha256:05266fc8b68c8a7d7fc042fe93096742690733a40370535166b9f4629e2bdabd"}
