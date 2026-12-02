@@ -100,3 +100,4 @@
 {"ns":"paketo-buildpacks","name":"clojure-tools","version":"2.19.7","yanked":false,"addr":"index.docker.io/paketobuildpacks/clojure-tools@sha256:d71332f4c467ef03605ca8f016bbe09db8c589f186aa97ed1c447a65c6c317d7"}
 {"ns":"paketo-buildpacks","name":"clojure-tools","version":"2.19.8","yanked":false,"addr":"index.docker.io/paketobuildpacks/clojure-tools@sha256:892698343ac80548b1271c738cd07945abb55929fc0a13428217841d5694c325"}
 {"ns":"paketo-buildpacks","name":"clojure-tools","version":"2.19.9","yanked":false,"addr":"index.docker.io/paketobuildpacks/clojure-tools@sha256:6108974d6d99ec3061702271522954dfde3745282144e4cfc720393282d1bcf8"}
+{"ns":"paketo-buildpacks","name":"clojure-tools","version":"2.19.10","yanked":false,"addr":"index.docker.io/paketobuildpacks/clojure-tools@sha256:8b5cad3cf194bea96bc8e65d0c8c3cd6643e424ae92ba6ec352af73259b2d5ec"}
