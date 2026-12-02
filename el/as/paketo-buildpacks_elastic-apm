@@ -66,3 +66,4 @@
 {"ns":"paketo-buildpacks","name":"elastic-apm","version":"7.4.4","yanked":false,"addr":"index.docker.io/paketobuildpacks/elastic-apm@sha256:917728235632a6796cf75f51309d8e217ce9c9ea7e5934f06ce5a673dbb21185"}
 {"ns":"paketo-buildpacks","name":"elastic-apm","version":"7.4.5","yanked":false,"addr":"index.docker.io/paketobuildpacks/elastic-apm@sha256:1d274e9fdd5ac0aab9f1555df09cbcdddbfcc61139aa485d72579ba1df1b14f9"}
 {"ns":"paketo-buildpacks","name":"elastic-apm","version":"7.4.6","yanked":false,"addr":"index.docker.io/paketobuildpacks/elastic-apm@sha256:08f7a70c2456629c31d5a4e8ce5b427a3871f61b7c7a1642bdb793b3bd61920d"}
+{"ns":"paketo-buildpacks","name":"elastic-apm","version":"7.4.7","yanked":false,"addr":"index.docker.io/paketobuildpacks/elastic-apm@sha256:8c90946094f0273d2e8aa6e70f137ca0f46a70d3522ecf83a896f90a79306be2"}
