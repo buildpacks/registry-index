@@ -135,3 +135,4 @@
 {"ns":"paketo-buildpacks","name":"spring-boot","version":"5.40.7","yanked":false,"addr":"index.docker.io/paketobuildpacks/spring-boot@sha256:7524de840a71881448b7ae7a11ae54ad69ce88102253a900ae93d773850cc8e7"}
 {"ns":"paketo-buildpacks","name":"spring-boot","version":"5.41.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/spring-boot@sha256:5884bc20b3bd046e2bd2a637f1d238cd4805b5f1243966f46657ecae393cc10f"}
 {"ns":"paketo-buildpacks","name":"spring-boot","version":"5.41.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/spring-boot@sha256:68338fc01cc3291bdfa4e4c72f18eb0f5ab21225700b76bd021fee0de99e9d51"}
+{"ns":"paketo-buildpacks","name":"spring-boot","version":"5.41.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/spring-boot@sha256:317d74094783475e853c06b4722dfdac1800ac537dc3a4787c3f2288b8595ac2"}
