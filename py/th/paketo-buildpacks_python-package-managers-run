@@ -34,3 +34,4 @@
 {"ns":"paketo-buildpacks","name":"python-package-managers-run","version":"0.6.13","yanked":false,"addr":"index.docker.io/paketobuildpacks/python-package-managers-run@sha256:5d0ab750c64535ec439f8dc19f050bf6ee8b70659d395221ff687ca167141562"}
 {"ns":"paketo-buildpacks","name":"python-package-managers-run","version":"0.6.14","yanked":false,"addr":"index.docker.io/paketobuildpacks/python-package-managers-run@sha256:0cf2af3efc0975e01c86ca57248211d9f4d033384a6cedd2ba793e87b18d5271"}
 {"ns":"paketo-buildpacks","name":"python-package-managers-run","version":"0.6.15","yanked":false,"addr":"index.docker.io/paketobuildpacks/python-package-managers-run@sha256:8508a2e698f84cb26fbd2e52a41e5dcb1ce4a9f3c157587261891ad7fb18f58a"}
+{"ns":"paketo-buildpacks","name":"python-package-managers-run","version":"0.6.16","yanked":false,"addr":"index.docker.io/paketobuildpacks/python-package-managers-run@sha256:1e9d98e5957a812cbd55753c23186bf8ad29c17fecd7f8a79ba47e5eb493ef01"}
