@@ -90,3 +90,4 @@
 {"ns":"paketo-buildpacks","name":"git","version":"1.1.22","yanked":false,"addr":"index.docker.io/paketobuildpacks/git@sha256:0aacfbf215edfcef4eb21d35bc70a7efa2660725ec11797af86d8965a26a20ca"}
 {"ns":"paketo-buildpacks","name":"git","version":"1.1.23","yanked":false,"addr":"index.docker.io/paketobuildpacks/git@sha256:da79dd6c6133ab9977b0694fece0bb772d473039ce5e035c9c4779b129d70a75"}
 {"ns":"paketo-buildpacks","name":"git","version":"1.1.24","yanked":false,"addr":"index.docker.io/paketobuildpacks/git@sha256:5d8211800a974ae144e377847e9d87cbdb193c75e60ef41e698726bb7ace3cad"}
+{"ns":"paketo-buildpacks","name":"git","version":"1.1.25","yanked":false,"addr":"index.docker.io/paketobuildpacks/git@sha256:06a68a51b68c010b379a1a7f9d65c6e7b63b0ae39a5b8c0ed8f39fe62be4a903"}
