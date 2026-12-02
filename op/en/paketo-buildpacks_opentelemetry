@@ -68,3 +68,4 @@
 {"ns":"paketo-buildpacks","name":"opentelemetry","version":"2.32.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/opentelemetry@sha256:15ee64063caa8d02e5947abd4abeba2835d526e4088952f40969ebb5183297f4"}
 {"ns":"paketo-buildpacks","name":"opentelemetry","version":"2.32.3","yanked":false,"addr":"index.docker.io/paketobuildpacks/opentelemetry@sha256:5dc901249dfe4a7cbea4aa2827abbb3ba644002dc52f908e7984357290c285ec"}
 {"ns":"paketo-buildpacks","name":"opentelemetry","version":"2.32.4","yanked":false,"addr":"index.docker.io/paketobuildpacks/opentelemetry@sha256:a7078ebaa3bfce976c301cc58ba138f6e5f9daf7d7d39b1f4b7885d744903c5b"}
+{"ns":"paketo-buildpacks","name":"opentelemetry","version":"2.32.5","yanked":false,"addr":"index.docker.io/paketobuildpacks/opentelemetry@sha256:769b58cd3affc7a43277447bfbdf3153d0c4f830d4314370596024632f65a0aa"}
