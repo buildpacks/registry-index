@@ -77,3 +77,4 @@
 {"ns":"paketo-buildpacks","name":"leiningen","version":"4.17.8","yanked":false,"addr":"index.docker.io/paketobuildpacks/leiningen@sha256:9d0208bb1795e165590c96d208114cdad64eda1b378fa1ccecc334af87d4d3ad"}
 {"ns":"paketo-buildpacks","name":"leiningen","version":"4.17.9","yanked":false,"addr":"index.docker.io/paketobuildpacks/leiningen@sha256:83d8f4d48f1652b37e68375dd27f002ea0b9b0673a67168c7263e47cd9b16a85"}
 {"ns":"paketo-buildpacks","name":"leiningen","version":"4.17.10","yanked":false,"addr":"index.docker.io/paketobuildpacks/leiningen@sha256:0ab0df62558c05923927d5e2ba6eb6702d2455aadfe3bf336411e48c8bfc4574"}
+{"ns":"paketo-buildpacks","name":"leiningen","version":"4.17.11","yanked":false,"addr":"index.docker.io/paketobuildpacks/leiningen@sha256:161ac9fc90be6b771fb8b354eb9459858af114d4fdc85d9bf91bb562d4729bc3"}
