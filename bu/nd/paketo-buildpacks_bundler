@@ -141,3 +141,4 @@
 {"ns":"paketo-buildpacks","name":"bundler","version":"0.10.14","yanked":false,"addr":"index.docker.io/paketobuildpacks/bundler@sha256:297ba18a48ee96cfcd209066e539bfacf604174f03f280b1c3e3866ad85e2e0f"}
 {"ns":"paketo-buildpacks","name":"bundler","version":"0.11.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/bundler@sha256:e262cda519feb609dc3f07acc84e988397e6c153a72997087abd471b21bc8333"}
 {"ns":"paketo-buildpacks","name":"bundler","version":"0.11.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/bundler@sha256:97d31bf7fc2075f1d955216206d9ffc46bc00e22806feeba1a937d608652b4ed"}
+{"ns":"paketo-buildpacks","name":"bundler","version":"0.11.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/bundler@sha256:f10472227aa143381313431e8e0d888ab43997d46a6d5fb9f572f4f0761da98c"}
