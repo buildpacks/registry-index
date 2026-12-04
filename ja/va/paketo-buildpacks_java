@@ -260,3 +260,4 @@
 {"ns":"paketo-buildpacks","name":"java","version":"22.9.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/java@sha256:f99ba8fd8f2e809749809de8f6937a057e4649cd5ab4a0f2e92b547266339a76"}
 {"ns":"paketo-buildpacks","name":"java","version":"22.10.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/java@sha256:fc85cd4628fcdb50089d55331e2b48511195993111972d05b24d3df40332e153"}
 {"ns":"paketo-buildpacks","name":"java","version":"22.11.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/java@sha256:8e955ba6cbe34ad99253df7ed3fad9fc29388f22263199fd1c84a199ea21b5f7"}
+{"ns":"paketo-buildpacks","name":"java","version":"22.12.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/java@sha256:a6f0337c55bde1a2e3fbc2d4a8500065e646f24eab2a4d697e46ccb882daa43b"}
