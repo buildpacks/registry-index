@@ -102,3 +102,4 @@
 {"ns":"paketo-buildpacks","name":"adoptium","version":"12.7.3","yanked":false,"addr":"docker.io/paketobuildpacks/adoptium@sha256:82e2940e2f4533fdb558e14ee4f5c85cf673203b98518dfc02fed6c1d03931a6"}
 {"ns":"paketo-buildpacks","name":"adoptium","version":"12.7.4","yanked":false,"addr":"docker.io/paketobuildpacks/adoptium@sha256:a53eceeb9acd3ebf10f715a7b0a3af4dcf936df68db1122c960b06d9766fcdfa"}
 {"ns":"paketo-buildpacks","name":"adoptium","version":"12.7.5","yanked":false,"addr":"docker.io/paketobuildpacks/adoptium@sha256:d0ecc6681cd6615f85ed984b173e48b8d8084f9e5add334537badcdc87b5cb6e"}
+{"ns":"paketo-buildpacks","name":"adoptium","version":"12.7.6","yanked":false,"addr":"docker.io/paketobuildpacks/adoptium@sha256:14060f7865ccfc1dac53b8b9b6074ebbf195ad2d0c933f0e6c499f18cd9e5595"}
