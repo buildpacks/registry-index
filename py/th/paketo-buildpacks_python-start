@@ -83,3 +83,4 @@
 {"ns":"paketo-buildpacks","name":"python-start","version":"0.18.8","yanked":false,"addr":"index.docker.io/paketobuildpacks/python-start@sha256:a5891c9cc2c550b775d184d357ba87a345ae44deffc3e2bc697d7ad0562d8e01"}
 {"ns":"paketo-buildpacks","name":"python-start","version":"0.18.9","yanked":false,"addr":"index.docker.io/paketobuildpacks/python-start@sha256:bca2db307be266e1b503f9e1eb5d41f9949a84f328fb30c6f2b6e118f71151e2"}
 {"ns":"paketo-buildpacks","name":"python-start","version":"0.18.10","yanked":false,"addr":"index.docker.io/paketobuildpacks/python-start@sha256:c65b18aa9764d0bcc227bd0a0d82b2ec8346fa4b31a2a72f0388d38f8c4701dd"}
+{"ns":"paketo-buildpacks","name":"python-start","version":"0.18.11","yanked":false,"addr":"index.docker.io/paketobuildpacks/python-start@sha256:a0a0af4705ba3c883d1c79393fd15bc256a5ee3cd30a989d8a599eca2da17894"}
