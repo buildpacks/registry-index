@@ -102,3 +102,4 @@
 {"ns":"paketo-buildpacks","name":"thin","version":"0.5.91","yanked":false,"addr":"index.docker.io/paketobuildpacks/thin@sha256:0edca63e723d9b28bc1581c1731f72a6b6ad5c51fb8ee85dc2908b73b2968d62"}
 {"ns":"paketo-buildpacks","name":"thin","version":"0.5.92","yanked":false,"addr":"index.docker.io/paketobuildpacks/thin@sha256:fe255b545e5413e7648a60a8d4a820a3e34aab8e9a4702db427cad1eca610c66"}
 {"ns":"paketo-buildpacks","name":"thin","version":"0.5.93","yanked":false,"addr":"index.docker.io/paketobuildpacks/thin@sha256:7a4e40c10ccbe58fa468a4719c6e101a135739f29108e16c58c1428017142dac"}
+{"ns":"paketo-buildpacks","name":"thin","version":"0.5.94","yanked":false,"addr":"index.docker.io/paketobuildpacks/thin@sha256:114ec6f2861e2f63bb1e352049cd3cdec749ca47830c6cd35285fb43615678d2"}
