@@ -70,3 +70,4 @@
 {"ns":"paketo-buildpacks","name":"native-image","version":"5.19.5","yanked":false,"addr":"index.docker.io/paketobuildpacks/native-image@sha256:537eea166d627a4bd3620225ca909e3742e21fda90c738752b170231eff4167f"}
 {"ns":"paketo-buildpacks","name":"native-image","version":"5.19.6","yanked":false,"addr":"index.docker.io/paketobuildpacks/native-image@sha256:5c031abc7dc52e013e06f194f31cab1055c94b8eac3467fd8ffa9d19ade9db2e"}
 {"ns":"paketo-buildpacks","name":"native-image","version":"5.19.7","yanked":false,"addr":"index.docker.io/paketobuildpacks/native-image@sha256:a5f4a318ccddf6e3538f18d372972f54d89edd91879e361a21e0d8c30de189d3"}
+{"ns":"paketo-buildpacks","name":"native-image","version":"5.19.8","yanked":false,"addr":"index.docker.io/paketobuildpacks/native-image@sha256:c29ed08d305317417cf1c908d30c53b0afe4df35d87024e067b6ed48f2d5ce9e"}
