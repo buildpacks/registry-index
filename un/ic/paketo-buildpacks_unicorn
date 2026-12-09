@@ -105,3 +105,4 @@
 {"ns":"paketo-buildpacks","name":"unicorn","version":"0.4.94","yanked":false,"addr":"index.docker.io/paketobuildpacks/unicorn@sha256:ed6bcca6f2dc70bd6c094f3c664367fc826f8a656b5b5ae743a818164ce9b222"}
 {"ns":"paketo-buildpacks","name":"unicorn","version":"0.4.95","yanked":false,"addr":"index.docker.io/paketobuildpacks/unicorn@sha256:bcc8a7c09704a83be07f54679baabeb2cf7615ce755ef36d736cdcf9aac766d7"}
 {"ns":"paketo-buildpacks","name":"unicorn","version":"0.4.96","yanked":false,"addr":"index.docker.io/paketobuildpacks/unicorn@sha256:5c0b9a95e061dc9f6b96d64b564eeece93ffbd74819e193407fe26683e7cba78"}
+{"ns":"paketo-buildpacks","name":"unicorn","version":"0.4.97","yanked":false,"addr":"index.docker.io/paketobuildpacks/unicorn@sha256:df8a8511b328f7bb83b9127efe849d7390f36c7833c9bbd47e1a4e7180113f92"}
