@@ -73,3 +73,4 @@
 {"ns":"paketo-buildpacks","name":"php-redis-session-handler","version":"0.2.64","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-redis-session-handler@sha256:4cc1bcbaa35c451649b4f31371e7936567f8566930da0c2e532b3357dd773a7f"}
 {"ns":"paketo-buildpacks","name":"php-redis-session-handler","version":"0.2.65","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-redis-session-handler@sha256:f5e8175d82094ee9f384bc0fb54315462fe686b7f3c7ab529408ced6118eb2fc"}
 {"ns":"paketo-buildpacks","name":"php-redis-session-handler","version":"0.2.66","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-redis-session-handler@sha256:6f81e7ce0fbcf3f66d45e69ee6ba4d826988f6004228fa6ea9b8fabba22dd411"}
+{"ns":"paketo-buildpacks","name":"php-redis-session-handler","version":"0.2.67","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-redis-session-handler@sha256:9719aacf10fc6f3bc8d59673b434298ef09b3a64769f58888344ad2a98e67e30"}
