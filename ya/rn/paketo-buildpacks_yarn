@@ -147,3 +147,4 @@
 {"ns":"paketo-buildpacks","name":"yarn","version":"2.5.7","yanked":false,"addr":"index.docker.io/paketobuildpacks/yarn@sha256:e1c6c3ed66ddb62da55e8057591c67b8f36b8d6f02e533f91aaa03d51d96f935"}
 {"ns":"paketo-buildpacks","name":"yarn","version":"2.6.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/yarn@sha256:458f9993e822fde73ee41e583843411df96642da2a8b238f90dbe32483891d85"}
 {"ns":"paketo-buildpacks","name":"yarn","version":"2.6.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/yarn@sha256:3000cab4a2f1358c0d56e8ed088b38a7164d08f7ffa593fe4936e61d7aafe4e7"}
+{"ns":"paketo-buildpacks","name":"yarn","version":"2.6.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/yarn@sha256:31c4a978858129bf8b082e151fae9176091cd69bad1937b7e84a977c65887303"}
