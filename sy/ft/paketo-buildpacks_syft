@@ -142,3 +142,4 @@
 {"ns":"paketo-buildpacks","name":"syft","version":"2.44.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/syft@sha256:7652f36f22d3da51a41dadc77994a6a8172f374c6005f0c95318007c15d5ec9d"}
 {"ns":"paketo-buildpacks","name":"syft","version":"2.44.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/syft@sha256:a16621219d3b632a5a13679800cca7718a804cea99d7260839a71f76e19699f2"}
 {"ns":"paketo-buildpacks","name":"syft","version":"2.44.3","yanked":false,"addr":"index.docker.io/paketobuildpacks/syft@sha256:5a3e3109330cfb29b86093c500c5a25fc6d7e807faa03af5e0977d5e49e49551"}
+{"ns":"paketo-buildpacks","name":"syft","version":"2.44.4","yanked":false,"addr":"index.docker.io/paketobuildpacks/syft@sha256:409719ab1b40d1bebba334ab40a7aabf2be4ad10c93d3ac20b16fce79193f9ed"}
