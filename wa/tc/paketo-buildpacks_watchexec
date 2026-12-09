@@ -79,3 +79,4 @@
 {"ns":"paketo-buildpacks","name":"watchexec","version":"3.11.8","yanked":false,"addr":"index.docker.io/paketobuildpacks/watchexec@sha256:e0f4307a705b91feffbf3e3186d869056bd285a9260953f27cf2e594c12e0fce"}
 {"ns":"paketo-buildpacks","name":"watchexec","version":"3.11.9","yanked":false,"addr":"index.docker.io/paketobuildpacks/watchexec@sha256:299abed696ebbd63e35499de8e7877d528642c4929eabba40037ae5edadaa051"}
 {"ns":"paketo-buildpacks","name":"watchexec","version":"3.11.10","yanked":false,"addr":"index.docker.io/paketobuildpacks/watchexec@sha256:d571194cb196c01c4dc8b5d1bd7773e5699267efedb5f0138fbb6b9b148d7f09"}
+{"ns":"paketo-buildpacks","name":"watchexec","version":"3.11.11","yanked":false,"addr":"index.docker.io/paketobuildpacks/watchexec@sha256:f4fa92a4910ee8c9903571cb2f89321e5f86be57c78b4e34bbb0395d8c8b2f19"}
