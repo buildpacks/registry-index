@@ -157,3 +157,4 @@
 {"ns":"paketo-buildpacks","name":"mri","version":"2.0.17","yanked":false,"addr":"index.docker.io/paketobuildpacks/mri@sha256:eb9d15a8d60aa80ec903ea8aa8036c3a03d71e7e292cedb280ed5777aa9fd35a"}
 {"ns":"paketo-buildpacks","name":"mri","version":"2.0.18","yanked":false,"addr":"index.docker.io/paketobuildpacks/mri@sha256:6ba39cb0e6c04891168568d1c2d5bfa512bc5d2164fbdc3fea2c2675620fd88c"}
 {"ns":"paketo-buildpacks","name":"mri","version":"2.0.19","yanked":false,"addr":"index.docker.io/paketobuildpacks/mri@sha256:9fda90f49a8723ecfbd660e0b91cd1d6ffecfb67a8b4daa717cf1c31eef729b3"}
+{"ns":"paketo-buildpacks","name":"mri","version":"2.0.20","yanked":false,"addr":"index.docker.io/paketobuildpacks/mri@sha256:762aaf81e4576e475c812842d354aec23b26ad9b15ef507dabb2e3da0685cc10"}
