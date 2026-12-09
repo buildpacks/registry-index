@@ -55,3 +55,4 @@
 {"ns":"paketo-buildpacks","name":"tini","version":"0.5.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/tini@sha256:45b18c320d7c764175a39f6bc2a2601b4089e9adfdee33b109128a8e15017e2f"}
 {"ns":"paketo-buildpacks","name":"tini","version":"0.5.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/tini@sha256:e5b8a6c4622e28d24e15c4afdaf2d3599819eed013a6e3eff0b7414fa5f86d0f"}
 {"ns":"paketo-buildpacks","name":"tini","version":"0.5.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/tini@sha256:e7544e78dfd5bb5d6694796b1647ee0a16f3d5af2b33e06f6c6610c1c0007a4d"}
+{"ns":"paketo-buildpacks","name":"tini","version":"0.5.3","yanked":false,"addr":"index.docker.io/paketobuildpacks/tini@sha256:27757b5c626600152e1acc20b88e4897684027de79804a5bca85e0a4e9e3182d"}
