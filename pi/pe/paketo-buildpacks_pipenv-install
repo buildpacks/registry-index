@@ -83,3 +83,4 @@
 {"ns":"paketo-buildpacks","name":"pipenv-install","version":"0.7.52","yanked":false,"addr":"index.docker.io/paketobuildpacks/pipenv-install@sha256:a39174a6b38f5d6792b4fbd5dc9a4c12f6a40c7e9720fe13270208d15520d68c"}
 {"ns":"paketo-buildpacks","name":"pipenv-install","version":"0.7.53","yanked":false,"addr":"index.docker.io/paketobuildpacks/pipenv-install@sha256:643c59908dcc2c53d886332f664e7cc67fe72f686c3a25906b3417ac8caf50e8"}
 {"ns":"paketo-buildpacks","name":"pipenv-install","version":"0.7.54","yanked":false,"addr":"index.docker.io/paketobuildpacks/pipenv-install@sha256:ec6707416e9374432efc3497bb81b4a4285a60b5ccc26f6244d613a0f0e079c4"}
+{"ns":"paketo-buildpacks","name":"pipenv-install","version":"0.7.55","yanked":false,"addr":"index.docker.io/paketobuildpacks/pipenv-install@sha256:3b32e4961a861885b832ddc7dc2cf3d8032d120c15b4a6734cbc411b3119152a"}
