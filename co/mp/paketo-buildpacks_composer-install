@@ -56,3 +56,4 @@
 {"ns":"paketo-buildpacks","name":"composer-install","version":"0.3.43","yanked":false,"addr":"index.docker.io/paketobuildpacks/composer-install@sha256:ceaacb9710fa64ffad44dacfa91cae0cb7071c05d0fa98aace5627894ac16b6f"}
 {"ns":"paketo-buildpacks","name":"composer-install","version":"0.3.44","yanked":false,"addr":"index.docker.io/paketobuildpacks/composer-install@sha256:cd4584dc1567b40bdf1e5b04c2f3109be4d7721594d136f77d8e7cb4812d236e"}
 {"ns":"paketo-buildpacks","name":"composer-install","version":"0.3.45","yanked":false,"addr":"index.docker.io/paketobuildpacks/composer-install@sha256:898fefeae18f1aaff7e593add79a2d50fedea6f253f110ed6545372c72b7ead4"}
+{"ns":"paketo-buildpacks","name":"composer-install","version":"0.3.46","yanked":false,"addr":"index.docker.io/paketobuildpacks/composer-install@sha256:9c21515c1b1477424d9e98d9c5d0d0c700d10efe78792dbc0f153d5c5563bce7"}
