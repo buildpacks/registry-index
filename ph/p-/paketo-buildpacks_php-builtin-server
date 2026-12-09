@@ -74,3 +74,4 @@
 {"ns":"paketo-buildpacks","name":"php-builtin-server","version":"0.4.62","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-builtin-server@sha256:2b0a4b69447fc6467e3fb79d2e1a3ad6bdf08778d42b1ac3c11699d2c41d927e"}
 {"ns":"paketo-buildpacks","name":"php-builtin-server","version":"0.4.63","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-builtin-server@sha256:877906bf1530ea1e07442d6c4e367f7aa0949965eef8bcdd61eccd7de4b04c63"}
 {"ns":"paketo-buildpacks","name":"php-builtin-server","version":"0.4.64","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-builtin-server@sha256:835d033e6a98b68761384c7d9db0888feb10e920bbcea0987cdd36fc149680ca"}
+{"ns":"paketo-buildpacks","name":"php-builtin-server","version":"0.4.65","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-builtin-server@sha256:de75311b73cfc9da2e7077ed255135e0797f5b49a4ed22024323f5d5f68f0de4"}
