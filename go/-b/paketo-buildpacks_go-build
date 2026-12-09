@@ -146,3 +146,4 @@
 {"ns":"paketo-buildpacks","name":"go-build","version":"2.4.50","yanked":false,"addr":"index.docker.io/paketobuildpacks/go-build@sha256:26ead6e3dbe1121c0d76aeef5b5ecd24b3c256e8542a72d58f3670101f786ac1"}
 {"ns":"paketo-buildpacks","name":"go-build","version":"2.4.51","yanked":false,"addr":"index.docker.io/paketobuildpacks/go-build@sha256:5339d40970b2889e5be57df4f513ecb79a4f56cbd3503f193b256041ec8348cf"}
 {"ns":"paketo-buildpacks","name":"go-build","version":"2.4.52","yanked":false,"addr":"index.docker.io/paketobuildpacks/go-build@sha256:2053e299722380154251b8227f535b0cd1654d24c907d9256819e02bb3732d9c"}
+{"ns":"paketo-buildpacks","name":"go-build","version":"2.4.53","yanked":false,"addr":"index.docker.io/paketobuildpacks/go-build@sha256:bf50ffb919d810482ed0e693b5235a3db23cc118039efd6468bd92f37da736df"}
