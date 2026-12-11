@@ -132,3 +132,4 @@
 {"ns":"paketo-buildpacks","name":"ruby","version":"3.5.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/ruby@sha256:34f98ac9a162aeeb4d49df493a776eaadee75f33e73162578389f0946aaff137"}
 {"ns":"paketo-buildpacks","name":"ruby","version":"3.6.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/ruby@sha256:77eaf41397efcb8f17cb2047858b2caafc618253653d91163748a5ce0987cb24"}
 {"ns":"paketo-buildpacks","name":"ruby","version":"3.6.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/ruby@sha256:b449e452e220274ccb19071229d51db57d7f95bdc1d872c0e127dc986acf4d4f"}
+{"ns":"paketo-buildpacks","name":"ruby","version":"3.7.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/ruby@sha256:08931c8e75b57bfa6a86d0f2ec9a80f4773d3dac143420b925dc16781fff940e"}
