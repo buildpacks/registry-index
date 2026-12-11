@@ -186,3 +186,4 @@
 {"ns":"paketo-buildpacks","name":"apache-tomcat","version":"8.12.8","yanked":false,"addr":"index.docker.io/paketobuildpacks/apache-tomcat@sha256:5955104074b0056ad05b3da4dd688a2b3e0978cc1db4bad63d2e97aaf83e8193"}
 {"ns":"paketo-buildpacks","name":"apache-tomcat","version":"8.12.9","yanked":false,"addr":"index.docker.io/paketobuildpacks/apache-tomcat@sha256:c3da7bfa9c219b29b4823b7fd0d2953bafcd670121363114b49080155c7c2b61"}
 {"ns":"paketo-buildpacks","name":"apache-tomcat","version":"8.12.10","yanked":false,"addr":"index.docker.io/paketobuildpacks/apache-tomcat@sha256:88b4e1d5b96512037df522b3d3d07adad60fdf9c0a41ebf843ed384a0073cc06"}
+{"ns":"paketo-buildpacks","name":"apache-tomcat","version":"8.13.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/apache-tomcat@sha256:113d88d57bf21a8016486a41039f8c914d172c8808ab3b80ce3db59835904055"}
