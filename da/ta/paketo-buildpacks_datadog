@@ -156,3 +156,4 @@
 {"ns":"paketo-buildpacks","name":"datadog","version":"6.15.5","yanked":false,"addr":"index.docker.io/paketobuildpacks/datadog@sha256:c076a40199f719ebc89096f9bddb3e6a4db54dc102056b920bf6ebb433d2bbd2"}
 {"ns":"paketo-buildpacks","name":"datadog","version":"6.15.6","yanked":false,"addr":"index.docker.io/paketobuildpacks/datadog@sha256:bee2ed10c7827ba7291130997537577eb0eec6770efc1528df8178acd800215c"}
 {"ns":"paketo-buildpacks","name":"datadog","version":"6.15.7","yanked":false,"addr":"index.docker.io/paketobuildpacks/datadog@sha256:6bb30cc475c01087713eedc72a50edc2234fa5f9f5899e136ea58ab0ef8c9523"}
+{"ns":"paketo-buildpacks","name":"datadog","version":"6.15.8","yanked":false,"addr":"index.docker.io/paketobuildpacks/datadog@sha256:309ba78893b9d326edbb7f8fa86e16a57f869907a08f9cf2e53c990a1280c549"}
