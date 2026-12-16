@@ -90,3 +90,4 @@
 {"ns":"paketo-buildpacks","name":"php-fpm","version":"0.2.79","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-fpm@sha256:40a1e9c2762d0213600f61dc76f2a9d35af6eb9ce2a1e7df195080e0d24f40da"}
 {"ns":"paketo-buildpacks","name":"php-fpm","version":"0.2.80","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-fpm@sha256:0c76ad490f0dd340b0f18003f2c879a02c7d787033313442595fa06b72e084d6"}
 {"ns":"paketo-buildpacks","name":"php-fpm","version":"0.2.81","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-fpm@sha256:958ea0397924089a955009be1c630b57fd3537f9ae48b748576b1cebb010b2f7"}
+{"ns":"paketo-buildpacks","name":"php-fpm","version":"0.2.82","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-fpm@sha256:f7cce0ac4d2f289c9019adbe5e1d8d43037f0931073e60c49a76ca6ff40c202b"}
