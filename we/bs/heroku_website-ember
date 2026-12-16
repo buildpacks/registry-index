@@ -18,3 +18,4 @@
 {"ns":"heroku","name":"website-ember","version":"3.5.0","yanked":false,"addr":"docker.io/heroku/buildpack-website-ember@sha256:90e1ffb7a92be5f4773f00f2a19ac8cb4166de490d3ce2ac1e48edcbf89bd274"}
 {"ns":"heroku","name":"website-ember","version":"3.5.1","yanked":false,"addr":"docker.io/heroku/buildpack-website-ember@sha256:3589c5695fdd4b6b3a58bbad3bc632086dc33cbed1dc195cf33626bd3895c671"}
 {"ns":"heroku","name":"website-ember","version":"3.5.2","yanked":false,"addr":"docker.io/heroku/buildpack-website-ember@sha256:acb82b0cf3f1a0efe4118efc735b748582adb08af7c34cafafad22411fa41f3e"}
+{"ns":"heroku","name":"website-ember","version":"3.5.3","yanked":false,"addr":"docker.io/heroku/buildpack-website-ember@sha256:8a37c6afdef516160abf7a6a4c657811e40f4783ce839580360084b5529b2da2"}
