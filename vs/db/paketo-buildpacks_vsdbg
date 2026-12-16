@@ -135,3 +135,4 @@
 {"ns":"paketo-buildpacks","name":"vsdbg","version":"0.6.53","yanked":false,"addr":"index.docker.io/paketobuildpacks/vsdbg@sha256:924eb948cc462a012831f8fe2c15be6f56731d4b509a12427d1ee4f2f19d3130"}
 {"ns":"paketo-buildpacks","name":"vsdbg","version":"0.6.54","yanked":false,"addr":"index.docker.io/paketobuildpacks/vsdbg@sha256:3524377eb8d0acea4b862d1087d2c789d1ad1c43eef21cabf81b1db0be0f1059"}
 {"ns":"paketo-buildpacks","name":"vsdbg","version":"0.6.55","yanked":false,"addr":"index.docker.io/paketobuildpacks/vsdbg@sha256:70a864524d34ba2e36118380a3b0dfed25df8454240a4880c4c6dc2ed9939b1b"}
+{"ns":"paketo-buildpacks","name":"vsdbg","version":"0.6.56","yanked":false,"addr":"index.docker.io/paketobuildpacks/vsdbg@sha256:406f8c11e702b0586570275487c122167b6314a20179f6f914ceae724b7f8d4c"}
