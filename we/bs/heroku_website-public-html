@@ -18,3 +18,4 @@
 {"ns":"heroku","name":"website-public-html","version":"3.5.0","yanked":false,"addr":"docker.io/heroku/buildpack-website-public-html@sha256:326d43a02025d47f9208d02537cf18b283af611851d25ee61059d52be215ccd1"}
 {"ns":"heroku","name":"website-public-html","version":"3.5.1","yanked":false,"addr":"docker.io/heroku/buildpack-website-public-html@sha256:bae80d5adcc15eb768481c6a19d6884c1797366964c0803568d48e97b353b11f"}
 {"ns":"heroku","name":"website-public-html","version":"3.5.2","yanked":false,"addr":"docker.io/heroku/buildpack-website-public-html@sha256:8be5abca57579bcd111f3e9f6758f5123ce48c59dc86886f23215898e8e38688"}
+{"ns":"heroku","name":"website-public-html","version":"3.5.3","yanked":false,"addr":"docker.io/heroku/buildpack-website-public-html@sha256:44a55f2c03796affe2db0ec58554c778da02e39f742322fafb48d03bc36e472f"}
