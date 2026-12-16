@@ -141,3 +141,4 @@
 {"ns":"paketo-buildpacks","name":"icu","version":"0.11.4","yanked":false,"addr":"index.docker.io/paketobuildpacks/icu@sha256:ac4fc4c7ff2488259f8157c62c8e1699302281274a6fe4beb80865a9f4e01a43"}
 {"ns":"paketo-buildpacks","name":"icu","version":"0.11.5","yanked":false,"addr":"index.docker.io/paketobuildpacks/icu@sha256:27d213c2405ca5fa9084b33a6cd4efe089c9c4b60dcfcd7cd60fd25966a4db75"}
 {"ns":"paketo-buildpacks","name":"icu","version":"0.11.6","yanked":false,"addr":"index.docker.io/paketobuildpacks/icu@sha256:95516b32f32626bf94ff4c934e8cc58991934cfc51f61163e81020dd0cd1fc4c"}
+{"ns":"paketo-buildpacks","name":"icu","version":"0.11.7","yanked":false,"addr":"index.docker.io/paketobuildpacks/icu@sha256:86ca65275fa2e4526ad50f50e6d6c4044d88952ed3e1a0bb8fb086e39099b1d5"}
