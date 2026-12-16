@@ -84,3 +84,4 @@
 {"ns":"paketo-buildpacks","name":"miniconda","version":"0.11.51","yanked":false,"addr":"index.docker.io/paketobuildpacks/miniconda@sha256:574d31b629efe64f726fc4900083c8aa935da52be6f2b5da39c9a8df149892b7"}
 {"ns":"paketo-buildpacks","name":"miniconda","version":"0.11.52","yanked":false,"addr":"index.docker.io/paketobuildpacks/miniconda@sha256:7be0f0db6cd5d05c6ae25b2fdafa4e52c586d806e87fa3a9b10e87f9cd7d0d6b"}
 {"ns":"paketo-buildpacks","name":"miniconda","version":"0.11.53","yanked":false,"addr":"index.docker.io/paketobuildpacks/miniconda@sha256:7ea0ecff5da297c130a72ab2dacdd0c9bdda19ded4ef81ddb37486d273808cfa"}
+{"ns":"paketo-buildpacks","name":"miniconda","version":"0.11.54","yanked":false,"addr":"index.docker.io/paketobuildpacks/miniconda@sha256:3cfadd47504aaf686cbd6fb013043dd038f3622a16e0ca5c9a7953b5a1c92428"}
