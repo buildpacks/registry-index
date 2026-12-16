@@ -86,3 +86,4 @@
 {"ns":"paketo-buildpacks","name":"pip-install","version":"0.7.54","yanked":false,"addr":"index.docker.io/paketobuildpacks/pip-install@sha256:ab487ebfbfa2e67604cab9d1802e8a871b769418c20772039367b3595b8c8329"}
 {"ns":"paketo-buildpacks","name":"pip-install","version":"0.7.55","yanked":false,"addr":"index.docker.io/paketobuildpacks/pip-install@sha256:adb2f049b5d33455ff215f66ee50bdf39037e1d4f5756056ef52fd3f1d8cac86"}
 {"ns":"paketo-buildpacks","name":"pip-install","version":"0.7.56","yanked":false,"addr":"index.docker.io/paketobuildpacks/pip-install@sha256:a5cdbb1ee9fb2752acb2cfe60c907e605915efaa7df9a4babe8569eefd4952d7"}
+{"ns":"paketo-buildpacks","name":"pip-install","version":"0.7.57","yanked":false,"addr":"index.docker.io/paketobuildpacks/pip-install@sha256:e666ad4d15444df7d3822e4f99d8af6a9349d6bab6ee392bfa5c3c3f619f4f14"}
