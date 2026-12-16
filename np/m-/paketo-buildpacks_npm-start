@@ -154,3 +154,4 @@
 {"ns":"paketo-buildpacks","name":"npm-start","version":"2.5.17","yanked":false,"addr":"index.docker.io/paketobuildpacks/npm-start@sha256:a33e772e5e321ba9044ca4de8bfe3e24da70c72a7a945db02cb45ddc74b2898f"}
 {"ns":"paketo-buildpacks","name":"npm-start","version":"2.5.18","yanked":false,"addr":"index.docker.io/paketobuildpacks/npm-start@sha256:f67c02d2837fc1733059f84e68f5bada33ab760c57f8b85fa66ebdb7e225da05"}
 {"ns":"paketo-buildpacks","name":"npm-start","version":"2.6.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/npm-start@sha256:f4ae3e15e4d93a749d726f54789acb211de47aaab0d7096ffab688317e055c69"}
+{"ns":"paketo-buildpacks","name":"npm-start","version":"2.6.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/npm-start@sha256:adbed4be42b7d4c4d4ff9894a302dacd1b2e0c948e7625f755d50eb0910d3e91"}
