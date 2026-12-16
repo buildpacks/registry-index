@@ -11,3 +11,4 @@
 {"ns":"heroku","name":"website-nextjs","version":"3.5.0","yanked":false,"addr":"docker.io/heroku/buildpack-website-nextjs@sha256:e957f12f3ee15ba9e3275f111d3131ab62b9b6a8b1b4daea575c77eda412f304"}
 {"ns":"heroku","name":"website-nextjs","version":"3.5.1","yanked":false,"addr":"docker.io/heroku/buildpack-website-nextjs@sha256:0288e9c13e0192d3f6ec27096bc21a100d9c6abd6baf149a82ce8c7c12de6106"}
 {"ns":"heroku","name":"website-nextjs","version":"3.5.2","yanked":false,"addr":"docker.io/heroku/buildpack-website-nextjs@sha256:c4802a83353b673128dd27c00bd0c646a6800fd571ebed2061e08b1db3b582d6"}
+{"ns":"heroku","name":"website-nextjs","version":"3.5.3","yanked":false,"addr":"docker.io/heroku/buildpack-website-nextjs@sha256:12ea142d75c7c39ec42a4b45a139f80694a26695d0a9261f2eee752074c284aa"}
