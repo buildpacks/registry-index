@@ -96,3 +96,4 @@
 {"ns":"paketo-buildpacks","name":"liberty","version":"7.2.7","yanked":false,"addr":"index.docker.io/paketobuildpacks/liberty@sha256:e5e6cfb4f6ab9f3302c833fb48a26b0aef7a77e905c93b667ccc321527516314"}
 {"ns":"paketo-buildpacks","name":"liberty","version":"7.2.8","yanked":false,"addr":"index.docker.io/paketobuildpacks/liberty@sha256:70a67e3784759cb575336c31fb31f3c6b5908b7fa6e66085e518639bede6e9b8"}
 {"ns":"paketo-buildpacks","name":"liberty","version":"7.2.9","yanked":false,"addr":"index.docker.io/paketobuildpacks/liberty@sha256:e13e3145855831355a54257eab337d52af6481865a07af61b73bd18a7595704f"}
+{"ns":"paketo-buildpacks","name":"liberty","version":"7.2.10","yanked":false,"addr":"index.docker.io/paketobuildpacks/liberty@sha256:7c872fa904ed31cfb64aec6df65baf58d4e3093c40901618111eb8eb21b6eb4c"}
