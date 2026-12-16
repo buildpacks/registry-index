@@ -123,3 +123,4 @@
 {"ns":"paketo-buildpacks","name":"httpd","version":"1.1.15","yanked":false,"addr":"index.docker.io/paketobuildpacks/httpd@sha256:d61b7c9024af373e5b9284714b3fd3b3127d80d12430a36971f21393926ed4e9"}
 {"ns":"paketo-buildpacks","name":"httpd","version":"1.2.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/httpd@sha256:1446e6c65a09ca544fed0b26d8846a8cd7878520eeba11e91a66aceb0a866160"}
 {"ns":"paketo-buildpacks","name":"httpd","version":"1.2.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/httpd@sha256:88d7418a5fb0841e18be7d5ef5623b3ae06cd39cec4feadf4f20f476d2759ab8"}
+{"ns":"paketo-buildpacks","name":"httpd","version":"1.2.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/httpd@sha256:b1d79da5462158f682667e8a91e3bc72b81ead15b9c6b8a005ba4c4811bcf16b"}
