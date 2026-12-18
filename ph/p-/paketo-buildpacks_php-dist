@@ -149,3 +149,4 @@
 {"ns":"paketo-buildpacks","name":"php-dist","version":"2.10.40","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-dist@sha256:4b60d3d4107017c46f6ba8215316aa97d1525b5aa2b948f7d00e023fc12e3c5b"}
 {"ns":"paketo-buildpacks","name":"php-dist","version":"2.10.41","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-dist@sha256:67c1ffdd6e2475402fb094b9ded7a93f5e3163d57ad9523682e6d86b10a594f4"}
 {"ns":"paketo-buildpacks","name":"php-dist","version":"2.10.42","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-dist@sha256:bea90dddfd6e63dfe881b8b71c5ab5c7abae95973dfa5295aec8a68c9b4465d6"}
+{"ns":"paketo-buildpacks","name":"php-dist","version":"2.11.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-dist@sha256:23184d7fc07f91f809c58f2581910c79b436e44c7cd25a0df7fc4466c103b348"}
