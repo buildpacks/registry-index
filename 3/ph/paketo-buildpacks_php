@@ -113,3 +113,4 @@
 {"ns":"paketo-buildpacks","name":"php","version":"3.8.3","yanked":false,"addr":"index.docker.io/paketobuildpacks/php@sha256:02dcc3e366cff821f3326b3a4685212f8a43fda4f9465009323ea7d5d85822fc"}
 {"ns":"paketo-buildpacks","name":"php","version":"3.8.4","yanked":false,"addr":"index.docker.io/paketobuildpacks/php@sha256:0dff91b117be7dcfaa8f3ef27ef0c75dc79404225fcaa48ecab3288234d9488c"}
 {"ns":"paketo-buildpacks","name":"php","version":"3.9.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/php@sha256:366a786503096a89e8497aabab2acd940741c442770509bf6ee5f522216bea59"}
+{"ns":"paketo-buildpacks","name":"php","version":"3.10.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/php@sha256:1ccb9966b82688bfd25d1f7fb73cfd0227f3bcf6c0902d5865189e669d67bc2b"}
