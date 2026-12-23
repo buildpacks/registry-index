@@ -97,3 +97,4 @@
 {"ns":"paketo-buildpacks","name":"poetry","version":"0.17.32","yanked":false,"addr":"index.docker.io/paketobuildpacks/poetry@sha256:024f70ff5db1891449e322995a4b248294425df4b2093a366fb53a37a33b9025"}
 {"ns":"paketo-buildpacks","name":"poetry","version":"0.17.33","yanked":false,"addr":"index.docker.io/paketobuildpacks/poetry@sha256:240eee36f1d06992702f29f91c395bfd97fa47b3db5fc4901cb35300f815519b"}
 {"ns":"paketo-buildpacks","name":"poetry","version":"0.18.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/poetry@sha256:7feb646d055ec43446063c47ee13c4c4559c85cf6e33f023b5a90b646cee6118"}
+{"ns":"paketo-buildpacks","name":"poetry","version":"0.18.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/poetry@sha256:3a0f9d8d512add30261ad676446b0953919acfead848205c530a73c5d831ab6d"}
