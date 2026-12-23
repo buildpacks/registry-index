@@ -193,3 +193,4 @@
 {"ns":"paketo-buildpacks","name":"node-engine","version":"8.15.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/node-engine@sha256:5bc641deadb73fa1404f49a10e7f2fb2755b0a5d42e1e29509e08daed65b7e1a"}
 {"ns":"paketo-buildpacks","name":"node-engine","version":"9.0.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/node-engine@sha256:4d4d3e0ef9bf3e9a074f04316436124d5a378ff8fd5f08d55d46a482d6c757a6"}
 {"ns":"paketo-buildpacks","name":"node-engine","version":"9.1.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/node-engine@sha256:2fbbd530863a6048da0b3df378e4dff4c1180764c17946c2cf75615515c1897d"}
+{"ns":"paketo-buildpacks","name":"node-engine","version":"9.1.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/node-engine@sha256:fa6e2a0babbf7bec21ae412d0c7facf0dd24234f23fdf315cbd2276bdd601ca2"}
