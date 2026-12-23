@@ -143,3 +143,4 @@
 {"ns":"paketo-buildpacks","name":"nginx","version":"1.4.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/nginx@sha256:eee2154668c952161469992fa1b4494dbbc939545c4636f09dcd199c5f437066"}
 {"ns":"paketo-buildpacks","name":"nginx","version":"1.4.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/nginx@sha256:7c58a1352d0d55de2ffed52fbbbaede397d01c7d609feea9cca534a79c7bdef9"}
 {"ns":"paketo-buildpacks","name":"nginx","version":"1.5.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/nginx@sha256:32f4bd0a2d719a10a25338c35d62bc36fc296336bf65f1511fa6b6e6a1c0b8be"}
+{"ns":"paketo-buildpacks","name":"nginx","version":"1.5.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/nginx@sha256:4774a33f338b201c44c432559de0ba1cc6147dd10a1b1c5ec0229a9064c8025a"}
