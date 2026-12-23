@@ -80,3 +80,4 @@
 {"ns":"paketo-buildpacks","name":"conda-env-update","version":"0.8.52","yanked":false,"addr":"index.docker.io/paketobuildpacks/conda-env-update@sha256:7e5500d7b794cbaeaa002f891e092ef1d83caf6f4e8851b90990738ec83ce48e"}
 {"ns":"paketo-buildpacks","name":"conda-env-update","version":"0.8.53","yanked":false,"addr":"index.docker.io/paketobuildpacks/conda-env-update@sha256:cdd182f84fcdc3954758c6581464b2a7bd59164e972e4a134980fe44b6b4ddde"}
 {"ns":"paketo-buildpacks","name":"conda-env-update","version":"0.8.54","yanked":false,"addr":"index.docker.io/paketobuildpacks/conda-env-update@sha256:e99cf1dd8c12885ebb30f48e7e8530bd55cdf9919e7a7c2917ea6625ab5cbcfd"}
+{"ns":"paketo-buildpacks","name":"conda-env-update","version":"0.8.55","yanked":false,"addr":"index.docker.io/paketobuildpacks/conda-env-update@sha256:a5acfb7bd355fbf967dfbef60e90c580f943600f114cbf005279ddde6dce1736"}
