@@ -104,3 +104,4 @@
 {"ns":"paketo-buildpacks","name":"pip","version":"0.30.4","yanked":false,"addr":"index.docker.io/paketobuildpacks/pip@sha256:120435d6ad6ed8bde5b5a2cb9873a57bac9e958c70d3124e5fa0f15132aaa461"}
 {"ns":"paketo-buildpacks","name":"pip","version":"0.30.5","yanked":false,"addr":"index.docker.io/paketobuildpacks/pip@sha256:c7f05558da43de2fa704dbbb68e18c2d5e5e9da771f93ca7ff7a5cf541355e51"}
 {"ns":"paketo-buildpacks","name":"pip","version":"0.31.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/pip@sha256:3288960a03e9d7936efa3ce208566b51aeda137d7d9e9e145beded9fc0b7164b"}
+{"ns":"paketo-buildpacks","name":"pip","version":"0.31.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/pip@sha256:303ac88fa18abf646abea9f42d75804f52bc67a71945b92232cf093276967c99"}
