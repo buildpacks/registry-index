@@ -97,3 +97,4 @@
 {"ns":"paketo-buildpacks","name":"ubi-nodejs-extension","version":"1.6.51","yanked":false,"addr":"index.docker.io/paketobuildpacks/ubi-nodejs-extension@sha256:574a2f6568e5f3b9421dcec8c7039548b9e36b89a391f410d9fac135c1e5df52"}
 {"ns":"paketo-buildpacks","name":"ubi-nodejs-extension","version":"1.7.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/ubi-nodejs-extension@sha256:45352bbbd9d1badc93da5ce577bf17b8a6fd47c78d1d816d281d4f0f49a66a4c"}
 {"ns":"paketo-buildpacks","name":"ubi-nodejs-extension","version":"1.7.1","yanked":false,"addr":"index.docker.io/paketobuildpacks/ubi-nodejs-extension@sha256:fd1e2fae9b71b8a5e26749554b5bcbf4d6dac2637d1c60bb42e3b20865a92d9d"}
+{"ns":"paketo-buildpacks","name":"ubi-nodejs-extension","version":"1.7.2","yanked":false,"addr":"index.docker.io/paketobuildpacks/ubi-nodejs-extension@sha256:5a59a5b2ea7110d500dfdad4b48353ad65968ec5b9c94a3d96e1d52aefe2063a"}
