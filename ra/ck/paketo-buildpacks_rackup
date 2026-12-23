@@ -97,3 +97,4 @@
 {"ns":"paketo-buildpacks","name":"rackup","version":"0.4.87","yanked":false,"addr":"index.docker.io/paketobuildpacks/rackup@sha256:a9df0f529a8195d70a62a6f4411ea9d4ad9a95ad7d7bbdcdebc8f17afbc56859"}
 {"ns":"paketo-buildpacks","name":"rackup","version":"0.4.88","yanked":false,"addr":"index.docker.io/paketobuildpacks/rackup@sha256:758faa41122a173badbb4006fdcd9c8ed8dbdcf11ceb3f43ce8cd935cb294dcc"}
 {"ns":"paketo-buildpacks","name":"rackup","version":"0.4.89","yanked":false,"addr":"index.docker.io/paketobuildpacks/rackup@sha256:bd50e112720fcc6abc38dabd13f25346b33dfbceb8bb2b4d6555fe388164a441"}
+{"ns":"paketo-buildpacks","name":"rackup","version":"0.4.90","yanked":false,"addr":"index.docker.io/paketobuildpacks/rackup@sha256:4e4e2a070488d2c63e061c3b47c1b686e608f51a8b3aabc2b1ca41e05d68e807"}
