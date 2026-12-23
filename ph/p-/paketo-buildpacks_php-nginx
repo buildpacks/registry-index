@@ -80,3 +80,4 @@
 {"ns":"paketo-buildpacks","name":"php-nginx","version":"0.3.55","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-nginx@sha256:03deca50f7596e74d5289745e98230bd66521cecba88d656a8a007eb9115b9a5"}
 {"ns":"paketo-buildpacks","name":"php-nginx","version":"0.3.56","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-nginx@sha256:a731f462333d0e2c1f21116590d08da576254b7e69168fe862d4eeac19d8f9d5"}
 {"ns":"paketo-buildpacks","name":"php-nginx","version":"0.3.57","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-nginx@sha256:95c31d85de0c6a4ff2f6824fb1c3d8f48daa606702acef6d97246d0eecfbb3c8"}
+{"ns":"paketo-buildpacks","name":"php-nginx","version":"0.3.58","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-nginx@sha256:4cc9d75d33bb97fc56013463ac19db0e4bcd7f13c0b8b321871186001777599a"}
