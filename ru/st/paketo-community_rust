@@ -108,3 +108,4 @@
 {"ns":"paketo-community","name":"rust","version":"0.92.6","yanked":false,"addr":"index.docker.io/paketocommunity/rust@sha256:cf2eb23a63f230ae27be35a51991d7e2449934f2b1d68e4b28433389e5bb2a12"}
 {"ns":"paketo-community","name":"rust","version":"0.92.7","yanked":false,"addr":"index.docker.io/paketocommunity/rust@sha256:9be5319872a1e40e7a4fe3735fbf4bf63e1e51036555e15e310591e3d7d918aa"}
 {"ns":"paketo-community","name":"rust","version":"0.92.8","yanked":false,"addr":"index.docker.io/paketocommunity/rust@sha256:fee633fad8187dbca626054dd92419069afac2d7ede799ecf319770ed3be61c4"}
+{"ns":"paketo-community","name":"rust","version":"0.92.9","yanked":false,"addr":"index.docker.io/paketocommunity/rust@sha256:3524d17ce9efa7f912151482ca1e82d35b39a437bb3e276cf51cc4d5b7165626"}
