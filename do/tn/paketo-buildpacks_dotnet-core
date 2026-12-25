@@ -219,3 +219,4 @@
 {"ns":"paketo-buildpacks","name":"dotnet-core","version":"5.0.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-core@sha256:a489f9682933972071dec3f72e77341a21d937b4b35599db28348487e0c0e6be"}
 {"ns":"paketo-buildpacks","name":"dotnet-core","version":"5.1.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-core@sha256:e124efdee3b4b7f4a1a19250a5dfce693d96437ac28414abb3e4378747d44c8b"}
 {"ns":"paketo-buildpacks","name":"dotnet-core","version":"6.0.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-core@sha256:60e811356c0baf4e039665f82be259c922d11a52514c670493240fd34784186c"}
+{"ns":"paketo-buildpacks","name":"dotnet-core","version":"6.1.0","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-core@sha256:be815479d6f69a253577e1dd55070ec770d567f019fe4b351501f3b01b0bb0b1"}
