@@ -107,3 +107,4 @@
 {"ns":"paketo-buildpacks","name":"passenger","version":"0.16.13","yanked":false,"addr":"index.docker.io/paketobuildpacks/passenger@sha256:aca6a0d2f233d0b611de42071964c0d2a788ff65e8aa5f1edf65f274b5afae6e"}
 {"ns":"paketo-buildpacks","name":"passenger","version":"0.16.14","yanked":false,"addr":"index.docker.io/paketobuildpacks/passenger@sha256:599d2ac8ffb02208de5f6fa7caafa441c5de6c34a795a80996a6d752f2813f3c"}
 {"ns":"paketo-buildpacks","name":"passenger","version":"0.16.15","yanked":false,"addr":"index.docker.io/paketobuildpacks/passenger@sha256:93c94e0738a222ef8d4f9c0cc09f2095213131a1de79ce8fa0af19dbb1674c1f"}
+{"ns":"paketo-buildpacks","name":"passenger","version":"0.16.16","yanked":false,"addr":"index.docker.io/paketobuildpacks/passenger@sha256:d99c4bd2202a4affc347e7baf8076ad4c14ec8dd09a074abd796b1d190c49dac"}
