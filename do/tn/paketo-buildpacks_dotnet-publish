@@ -140,3 +140,4 @@
 {"ns":"paketo-buildpacks","name":"dotnet-publish","version":"1.3.21","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-publish@sha256:48019cc74e748536ad4d694f69f92b070a5a9b082e3e7e62e8c0a8d92cf78125"}
 {"ns":"paketo-buildpacks","name":"dotnet-publish","version":"1.3.22","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-publish@sha256:86b3affce0b2be18544c6b4023775d935946c25c5b8b146f9ff78107fa30a087"}
 {"ns":"paketo-buildpacks","name":"dotnet-publish","version":"1.3.23","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-publish@sha256:6ceb8a7027b5f4baf3f0c48b99d117e506522a9bc18a3c8fbcac62845722f9eb"}
+{"ns":"paketo-buildpacks","name":"dotnet-publish","version":"1.3.24","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-publish@sha256:b3f885ed0e15f769cedb9970649b96a29ecb81dae2f6d720898ca4550924cfe1"}
