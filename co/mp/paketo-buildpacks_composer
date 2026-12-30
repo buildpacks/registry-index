@@ -88,3 +88,4 @@
 {"ns":"paketo-buildpacks","name":"composer","version":"0.9.4","yanked":false,"addr":"index.docker.io/paketobuildpacks/composer@sha256:52994bb0235e20606e9d08984f3b68e764299cbc5df267aa949f723962eac87f"}
 {"ns":"paketo-buildpacks","name":"composer","version":"0.9.5","yanked":false,"addr":"index.docker.io/paketobuildpacks/composer@sha256:513615c1848edacdbf80bdb17bf5a98a2e5eca60f37aa5ba8037a48560d859b8"}
 {"ns":"paketo-buildpacks","name":"composer","version":"0.9.6","yanked":false,"addr":"index.docker.io/paketobuildpacks/composer@sha256:bac8d63f5c52e98d4a15015518382f15548a25a38cf6409e9ad5257e2209c68f"}
+{"ns":"paketo-buildpacks","name":"composer","version":"0.9.7","yanked":false,"addr":"index.docker.io/paketobuildpacks/composer@sha256:c75aac0b139a0fa773b5aecbf73c52f8fb937236e79b748652bf1fbf4911b3e2"}
