@@ -146,3 +146,4 @@
 {"ns":"paketo-buildpacks","name":"dotnet-execute","version":"1.2.52","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-execute@sha256:5b66b656fbdead09fa5f369681932f5635318758bf82553224cbe0a311bfd270"}
 {"ns":"paketo-buildpacks","name":"dotnet-execute","version":"1.2.53","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-execute@sha256:a139f8a2eef448c9c15e522b9a5ec4187c3636e103a866a6017756e2c81e127e"}
 {"ns":"paketo-buildpacks","name":"dotnet-execute","version":"1.2.54","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-execute@sha256:fe4e0e6105e32f364f7ddad133ba730852989edfa412ef74280c1a6fb7abbdb9"}
+{"ns":"paketo-buildpacks","name":"dotnet-execute","version":"1.2.55","yanked":false,"addr":"index.docker.io/paketobuildpacks/dotnet-execute@sha256:d287ec46c72dee4c9f528d2d3534edce24c1e5c41606c441b5d882a5cde7a946"}
