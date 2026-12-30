@@ -63,3 +63,4 @@
 {"ns":"paketo-buildpacks","name":"php-memcached-session-handler","version":"0.2.54","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-memcached-session-handler@sha256:34af89565bcc8398f198db300ab3732f357c6389c2bb4390dd1dd81c67787b03"}
 {"ns":"paketo-buildpacks","name":"php-memcached-session-handler","version":"0.2.55","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-memcached-session-handler@sha256:ccd5a7cbad7c138840a468a5d3743ecf66e2c8229d043a1309c8effa498f661a"}
 {"ns":"paketo-buildpacks","name":"php-memcached-session-handler","version":"0.2.56","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-memcached-session-handler@sha256:19924303bce6a900f666f329ca8d618728202915f6e9f07b8f2a8613a4acb5b4"}
+{"ns":"paketo-buildpacks","name":"php-memcached-session-handler","version":"0.2.57","yanked":false,"addr":"index.docker.io/paketobuildpacks/php-memcached-session-handler@sha256:7360499233d7ba5fb6c02a969d47c6450a27f26fd860fd0ff5ff90cf7c463348"}
