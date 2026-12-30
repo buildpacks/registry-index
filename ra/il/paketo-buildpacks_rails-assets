@@ -107,3 +107,4 @@
 {"ns":"paketo-buildpacks","name":"rails-assets","version":"0.10.61","yanked":false,"addr":"index.docker.io/paketobuildpacks/rails-assets@sha256:2f21cc26313e6284c44480fd8bc0cbc9f353954f2475d3b0ebb56e1400361c0b"}
 {"ns":"paketo-buildpacks","name":"rails-assets","version":"0.10.62","yanked":false,"addr":"index.docker.io/paketobuildpacks/rails-assets@sha256:4b238a6f0450fc581a0104f101e8ed6cda9e76babeb1b8a2daa63f913faf1879"}
 {"ns":"paketo-buildpacks","name":"rails-assets","version":"0.10.63","yanked":false,"addr":"index.docker.io/paketobuildpacks/rails-assets@sha256:24c61b00941b80cf23249305f8dcfc576eb77034f81fd997668ec74d25897459"}
+{"ns":"paketo-buildpacks","name":"rails-assets","version":"0.10.64","yanked":false,"addr":"index.docker.io/paketobuildpacks/rails-assets@sha256:74f35a3d6d0e8db20c73a275a18e5361e93c17e6d3e36a9ae380c83ce37a3609"}
