@@ -65,3 +65,4 @@
 {"ns":"paketo-buildpacks","name":"appdynamics","version":"8.4.7","yanked":false,"addr":"index.docker.io/paketobuildpacks/appdynamics@sha256:e9944592f71d026497b8f5988a6635136b33f654f442241484b501f60b6c9a9b"}
 {"ns":"paketo-buildpacks","name":"appdynamics","version":"8.4.8","yanked":false,"addr":"index.docker.io/paketobuildpacks/appdynamics@sha256:f39261b54168e23dd55fb7fd9e62ccd95b9c8a818b832ca0e73304a344284120"}
 {"ns":"paketo-buildpacks","name":"appdynamics","version":"8.4.9","yanked":false,"addr":"index.docker.io/paketobuildpacks/appdynamics@sha256:83e7cd7a080443c0a0eee90e41162ce5ee2a397d9e9115dbceb0b89e801fe9d7"}
+{"ns":"paketo-buildpacks","name":"appdynamics","version":"8.4.10","yanked":false,"addr":"index.docker.io/paketobuildpacks/appdynamics@sha256:02d31cb04be7ace0b8ec1d99b331addbfcdb1d4f382f9e02e37943dcb190e057"}
